@@ -37,8 +37,8 @@ Nesta seção teórica, apresentamos os principais conceitos necessários para c
 ## Exercícios práticos
 
 1. Exercício 1: Descreva, com suas próprias palavras, o conceito principal estudado.
-1. Exercício 2: Crie um exemplo prático onde o conteúdo da aula possa ser aplicado.
-1. Exercício 3: Resolva um pequeno problema utilizando a teoria apresentada.
+2. Exercício 2: Crie um exemplo prático onde o conteúdo da aula possa ser aplicado.
+3. Exercício 3: Resolva um pequeno problema utilizando a teoria apresentada.
 
 ---
 
@@ -50,7 +50,7 @@ Nesta aula sobre &quot;Introducao&quot;, revisamos os conceitos principais, obse
 
 ## Questionário
 
-Questão [object Object]1 (Dificuldade: easy)
+Questão 1 (Dificuldade: easy)
 
 Qual é o principal objetivo da aula &quot;Introducao&quot;?
 
@@ -59,7 +59,7 @@ Qual é o principal objetivo da aula &quot;Introducao&quot;?
 - Copiar códigos prontos sem entender.
 - Apenas decorar definições isoladas.
 
-Questão [object Object]1 (Dificuldade: easy)
+Questão 2 (Dificuldade: easy)
 
 O que é recomendado em ambientes de baixa conectividade?
 
@@ -68,7 +68,7 @@ O que é recomendado em ambientes de baixa conectividade?
 - Aguardar conexão estável para estudar.
 - Não utilizar recursos digitais.
 
-Questão [object Object]1 (Dificuldade: medium)
+Questão 3 (Dificuldade: medium)
 
 Por que exemplos simples são importantes no processo de aprendizagem?
 
@@ -77,7 +77,7 @@ Por que exemplos simples são importantes no processo de aprendizagem?
 - Porque ajudam a conectar teoria e prática.
 - Porque evitam que o aluno pense criticamente.
 
-Questão [object Object]1 (Dificuldade: medium)
+Questão 4 (Dificuldade: medium)
 
 Qual é a melhor forma de verificar se os objetivos de aprendizagem foram alcançados?
 
@@ -86,7 +86,7 @@ Qual é a melhor forma de verificar se os objetivos de aprendizagem foram alcan�
 - Focar apenas na introdução da aula.
 - Pular diretamente para o resumo.
 
-Questão [object Object]1 (Dificuldade: hard)
+Questão 5 (Dificuldade: hard)
 
 Em um contexto educacional, o que significa uma abordagem offline-first?
 
