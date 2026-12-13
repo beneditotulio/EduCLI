@@ -47,7 +47,7 @@ Language: English
 ## {{sectionTitles.exercises}}
 
 {{#each exercises}}
-1. {{this}}
+{{addOne @index}}. {{this}}
 {{/each}}
 
 ---
@@ -61,7 +61,7 @@ Language: English
 ## {{sectionTitles.quiz}}
 
 {{#each quiz}}
-{{../sectionTitles.question}} {{@indexPlusOne}} ({{../sectionTitles.difficulty}}: {{difficulty}})
+{{../sectionTitles.question}} {{addOne @index}} ({{../sectionTitles.difficulty}}: {{difficulty}})
 
 {{question}}
 
@@ -71,9 +71,7 @@ Language: English
 
 {{/each}}
 `;
-Handlebars.registerHelper("indexPlusOne", function (this: unknown, index: number) {
-  return index + 1;
-});
+Handlebars.registerHelper("addOne", (index: number) => index + 1);
 
 const template = Handlebars.compile(templateSource.trim());
 

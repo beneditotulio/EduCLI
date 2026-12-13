@@ -38,6 +38,8 @@ output/
       index.html
       roteiro.md
       quiz.json
+      styles.css
+      quiz.js
 ```
 
 ---

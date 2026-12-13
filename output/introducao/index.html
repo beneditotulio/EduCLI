@@ -4,57 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Introducao</title>
-  <style>
-    body {
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      margin: 0;
-      padding: 1.5rem;
-      line-height: 1.6;
-      background-color: #f5f5f5;
-      color: #222222;
-    }
-    .lesson {
-      max-width: 960px;
-      margin: 0 auto;
-      background-color: #ffffff;
-      padding: 2rem;
-      border-radius: 8px;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
-    }
-    h1, h2, h3 {
-      color: #1f2933;
-    }
-    h1 {
-      margin-top: 0;
-      font-size: 1.8rem;
-    }
-    h2 {
-      margin-top: 1.5rem;
-      font-size: 1.4rem;
-    }
-    ul {
-      padding-left: 1.25rem;
-    }
-    .meta {
-      font-size: 0.9rem;
-      color: #555555;
-      margin-bottom: 1rem;
-    }
-    .section {
-      margin-top: 1.25rem;
-    }
-    .quiz-question {
-      margin-bottom: 1rem;
-      padding: 0.75rem;
-      border-radius: 4px;
-      background-color: #f9fafb;
-    }
-    .quiz-meta {
-      font-size: 0.8rem;
-      color: #666666;
-      margin-bottom: 0.25rem;
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <article class="lesson">
@@ -115,79 +65,157 @@
 
     <section class="section">
       <h2>Questionário</h2>
-        <div class="quiz-question">
-          <div class="quiz-meta">
-            Questão [object Object]1 • Dificuldade: easy
-          </div>
-          <div>Qual é o principal objetivo da aula &quot;Introducao&quot;?</div>
-          <ul>
-              <li>Memorizar fórmulas sem contexto.</li>
-              <li>Compreender conceitos e aplicá-los em exemplos práticos.</li>
-              <li>Copiar códigos prontos sem entender.</li>
-              <li>Apenas decorar definições isoladas.</li>
-          </ul>
+      <div class="quiz-toolbar">
+        <div class="quiz-progress" id="quiz-progress" aria-live="polite"></div>
+        <div class="quiz-actions">
+          <button type="button" id="check-quiz" disabled>
+            Verificar respostas
+          </button>
+          <button type="button" id="reset-quiz" class="secondary">
+            Recomeçar
+          </button>
         </div>
-        <div class="quiz-question">
-          <div class="quiz-meta">
-            Questão [object Object]1 • Dificuldade: easy
-          </div>
-          <div>O que é recomendado em ambientes de baixa conectividade?</div>
-          <ul>
-              <li>Depender de vídeos online a todo momento.</li>
-              <li>Usar materiais offline bem estruturados.</li>
-              <li>Aguardar conexão estável para estudar.</li>
-              <li>Não utilizar recursos digitais.</li>
-          </ul>
-        </div>
-        <div class="quiz-question">
-          <div class="quiz-meta">
-            Questão [object Object]1 • Dificuldade: medium
-          </div>
-          <div>Por que exemplos simples são importantes no processo de aprendizagem?</div>
-          <ul>
-              <li>Porque substituem completamente a teoria.</li>
-              <li>Porque deixam o conteúdo mais confuso.</li>
-              <li>Porque ajudam a conectar teoria e prática.</li>
-              <li>Porque evitam que o aluno pense criticamente.</li>
-          </ul>
-        </div>
-        <div class="quiz-question">
-          <div class="quiz-meta">
-            Questão [object Object]1 • Dificuldade: medium
-          </div>
-          <div>Qual é a melhor forma de verificar se os objetivos de aprendizagem foram alcançados?</div>
-          <ul>
-              <li>Ignorar os exercícios propostos.</li>
-              <li>Refletir sobre os objetivos e revisar os exercícios.</li>
-              <li>Focar apenas na introdução da aula.</li>
-              <li>Pular diretamente para o resumo.</li>
-          </ul>
-        </div>
-        <div class="quiz-question">
-          <div class="quiz-meta">
-            Questão [object Object]1 • Dificuldade: hard
-          </div>
-          <div>Em um contexto educacional, o que significa uma abordagem offline-first?</div>
-          <ul>
-              <li>Depender de conexão constante com a internet.</li>
-              <li>Garantir que o conteúdo funcione bem sem internet.</li>
-              <li>Utilizar apenas redes sociais para ensino.</li>
-              <li>Impedir o uso de qualquer recurso digital.</li>
-          </ul>
-        </div>
+      </div>
+      <div id="quiz" class="quiz">
+          <fieldset class="quiz-question" data-correct-option="b">
+            <legend>
+              <span class="quiz-meta">
+                Questão 1 • Dificuldade: easy
+              </span>
+              <span class="question-text">Qual é o principal objetivo da aula &quot;Introducao&quot;?</span>
+            </legend>
+            <div class="quiz-options">
+                <label class="quiz-option">
+                  <input type="radio" name="question-q1" value="a" />
+                  <span>Memorizar fórmulas sem contexto.</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="question-q1" value="b" />
+                  <span>Compreender conceitos e aplicá-los em exemplos práticos.</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="question-q1" value="c" />
+                  <span>Copiar códigos prontos sem entender.</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="question-q1" value="d" />
+                  <span>Apenas decorar definições isoladas.</span>
+                </label>
+            </div>
+            <p class="quiz-feedback" aria-live="polite"></p>
+          </fieldset>
+          <fieldset class="quiz-question" data-correct-option="b">
+            <legend>
+              <span class="quiz-meta">
+                Questão 2 • Dificuldade: easy
+              </span>
+              <span class="question-text">O que é recomendado em ambientes de baixa conectividade?</span>
+            </legend>
+            <div class="quiz-options">
+                <label class="quiz-option">
+                  <input type="radio" name="question-q2" value="a" />
+                  <span>Depender de vídeos online a todo momento.</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="question-q2" value="b" />
+                  <span>Usar materiais offline bem estruturados.</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="question-q2" value="c" />
+                  <span>Aguardar conexão estável para estudar.</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="question-q2" value="d" />
+                  <span>Não utilizar recursos digitais.</span>
+                </label>
+            </div>
+            <p class="quiz-feedback" aria-live="polite"></p>
+          </fieldset>
+          <fieldset class="quiz-question" data-correct-option="c">
+            <legend>
+              <span class="quiz-meta">
+                Questão 3 • Dificuldade: medium
+              </span>
+              <span class="question-text">Por que exemplos simples são importantes no processo de aprendizagem?</span>
+            </legend>
+            <div class="quiz-options">
+                <label class="quiz-option">
+                  <input type="radio" name="question-q3" value="a" />
+                  <span>Porque substituem completamente a teoria.</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="question-q3" value="b" />
+                  <span>Porque deixam o conteúdo mais confuso.</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="question-q3" value="c" />
+                  <span>Porque ajudam a conectar teoria e prática.</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="question-q3" value="d" />
+                  <span>Porque evitam que o aluno pense criticamente.</span>
+                </label>
+            </div>
+            <p class="quiz-feedback" aria-live="polite"></p>
+          </fieldset>
+          <fieldset class="quiz-question" data-correct-option="b">
+            <legend>
+              <span class="quiz-meta">
+                Questão 4 • Dificuldade: medium
+              </span>
+              <span class="question-text">Qual é a melhor forma de verificar se os objetivos de aprendizagem foram alcançados?</span>
+            </legend>
+            <div class="quiz-options">
+                <label class="quiz-option">
+                  <input type="radio" name="question-q4" value="a" />
+                  <span>Ignorar os exercícios propostos.</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="question-q4" value="b" />
+                  <span>Refletir sobre os objetivos e revisar os exercícios.</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="question-q4" value="c" />
+                  <span>Focar apenas na introdução da aula.</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="question-q4" value="d" />
+                  <span>Pular diretamente para o resumo.</span>
+                </label>
+            </div>
+            <p class="quiz-feedback" aria-live="polite"></p>
+          </fieldset>
+          <fieldset class="quiz-question" data-correct-option="b">
+            <legend>
+              <span class="quiz-meta">
+                Questão 5 • Dificuldade: hard
+              </span>
+              <span class="question-text">Em um contexto educacional, o que significa uma abordagem offline-first?</span>
+            </legend>
+            <div class="quiz-options">
+                <label class="quiz-option">
+                  <input type="radio" name="question-q5" value="a" />
+                  <span>Depender de conexão constante com a internet.</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="question-q5" value="b" />
+                  <span>Garantir que o conteúdo funcione bem sem internet.</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="question-q5" value="c" />
+                  <span>Utilizar apenas redes sociais para ensino.</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="question-q5" value="d" />
+                  <span>Impedir o uso de qualquer recurso digital.</span>
+                </label>
+            </div>
+            <p class="quiz-feedback" aria-live="polite"></p>
+          </fieldset>
+      </div>
+      <div id="quiz-result" class="quiz-result" aria-live="polite" hidden></div>
     </section>
   </article>
-  <script>
-    document.querySelectorAll(".quiz-question").forEach(function (element, index) {
-      if (!element.querySelector("strong")) {
-        var label = document.createElement("div");
-        label.style.fontSize = "0.8rem";
-        label.style.color = "#999999";
-        label.style.marginTop = "0.25rem";
-        label.textContent = "";
-        element.appendChild(label);
-      }
-    });
-  </script>
+  <script src="quiz.js" defer></script>
 </body>
 </html>

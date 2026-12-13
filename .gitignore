@@ -12,3 +12,8 @@ cmake/**/CMake*
 out/
 # Node modules
 node_modules/
+
+# Environment files
+.env
+.env.*
+!.env.example

@@ -7,7 +7,8 @@
     "educli": "dist/index.js"
   },
   "scripts": {
-    "build": "tsc",
+    "prebuild": "node -e \"require('fs').rmSync('dist', { recursive: true, force: true })\"",
+    "build": "tsc -p tsconfig.build.json",
     "test": "vitest"
   },
   "keywords": [
